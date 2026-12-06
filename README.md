@@ -9,7 +9,6 @@ Android Engineer specializing in Modern Android Development (MAD). Proficient in
 ## 📧 Contact
 
 -   **Email:** dn.sandeeep@gmail.com
--   **Phone:** +91 8878997534
 -   **LinkedIn:** www.linkedin.com/in/dn-sandeeep
 -   **GitHub:** https://github.com/dn-sandeeep
 -   **Medium:** https://medium.com/@dn.sandeeep
@@ -17,24 +16,51 @@ Android Engineer specializing in Modern Android Development (MAD). Proficient in
 
 ---
 ## 💼 Work Experience
-#### The Streamliners (April 25)
-*The Streamliners builds MVPs to help startups launch and validate ideas quickly.*
 
-### [Madhav Stone](https://github.com/dn-sandeeep/Madhav-Stone)
+### Android Developer (contract) · [Madhav Stone](https://github.com/dn-sandeeep/Madhav-Stone-README) · Oct 2025 – present
+*Sole developer of a production inventory app for a granite and marble company, from requirements and Figma design to release.*
 - Tech Stack: Kotlin, Jetpack Compose, MVVM, Firebase, Coroutines, StateFlow, Git/GitHub.
-- Architected a production-grade inventory system using Firebase for backend services, implementing Role-Based Access Control (RBAC) for Admin, Managers, Liner, and Supervisors.
-- Integrated Firebase Firestore for real-time data synchronization, ensuring instant updates of stone processing stages across multiple devices.
-- Built a highly reactive UI system using Jetpack Compose and StateFlow to render dynamic data tables and live machine status dashboards.
+- Built Role-Based Access Control (RBAC) on Firebase for Admin, Manager, Liner and Supervisor roles.
+- Integrated Firebase Firestore for real-time sync, so stone processing stages update instantly across devices.
+- Built reactive data tables and live machine-status dashboards with Jetpack Compose and StateFlow.
+- Added PDF generation for sales and vendor inventory reports, shared directly from the app.
 
-### Veda Connect
-- Tech Stack: Kotlin, Jetpack Compose, MVVM, Firebase, Coroutines, StateFlow, Git/GitHub,  Play Store.
-- Designed and developed a feature-rich Android app providing users with Vedic knowledge.
-- Built a modular navigation system using Bottom Navigation Bar, connecting multiple key sections such as Content, Gamified, and Awareness screens.
-- Managed Play Store deployment, app signing, and version updates, ensuring smooth release management.
+### Android Engineer Intern · The Streamliners · Nov 2024 – Oct 2025
+*The Streamliners builds MVPs to help startups launch and validate ideas quickly.*
+- Built a laundry service app and a user/admin dashboard app to manage orders and service status, in Kotlin and Jetpack Compose.
+- Used Firebase Firestore for real-time order updates and Firebase Authentication for sign-in.
+- Followed MVVM and clean-code practices, and tested across multiple Android devices.
+
 ---
 
-## Projects 
-### 🍿 [TimePass](https://github.com/username/TimePass)
+## Projects
+
+### 🛒 Groow — Shop management app for small retailers
+
+<a href='https://play.google.com/store/apps/details?id=com.sandeep.groow'>
+  <img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width="150"/>
+</a>
+
+> Billing, stock, customer credit, expenses, staff attendance/salary and sales reports, in English and Hindi.
+- 👥 Owner and employee roles: staff join with a shop code and PIN; the owner approves sessions and sets permissions
+- ⚖️ Packaged and loose stock with kg/gram and litre/ml unit conversion, plus a customer credit ledger with payment reminders
+- 🏗️ Kotlin · Jetpack Compose · Hilt · Room (18 schema versions with migrations) · Firestore sync · Firebase Auth
+- ✅ Business rules (profit, checkout permissions, unit conversion) in a domain layer covered by JUnit tests
+
+---
+
+### 📿 Veda Connect — Hackathon team project
+
+<a href='https://play.google.com/store/apps/details?id=com.DeepSoni.vedaconnect'>
+  <img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width="150"/>
+</a>
+
+- Co-built with a 5-member team at the India in Pixels hackathon: an app that brings Rigveda knowledge to everyday users.
+- Built the bottom-navigation structure linking the Content, Gamified and Awareness sections.
+- Handled Play Store deployment, app signing and version updates.
+
+---
+### 🍿 [TimePass](https://github.com/dn-sandeeep/Time-Pass--README)
 > A modern Android application delivering curated content recommendations with a seamless user experience.
 
 - **📱 Fully Declarative UI & Custom Theming:** Built the entire user interface from scratch using **Jetpack Compose**. Avoided default themes by implementing a unified, custom design system (`Theme.kt`, `Color.kt`) for a personalized look.
@@ -44,7 +70,7 @@ Android Engineer specializing in Modern Android Development (MAD). Proficient in
 - **⚙️ Modern Build System:** Migrated to centralized dependency management using **Kotlin DSL (`build.gradle.kts`)** and **Gradle Version Catalogs (`libs.versions.toml`)** for highly optimized, reproducible, and faster builds.
 
 
-### 💰 [Gandhi Money](https://github.com/dn-sandeeep/Personal-Finance-Companion)
+### 💰 [Gandhi Money](https://play.google.com/store/apps/details?id=com.sandeep.personalfinancecompanion)
 
 <a href='https://play.google.com/store/apps/details?id=com.sandeep.personalfinancecompanion'>
   <img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width="150"/>
@@ -59,7 +85,6 @@ Android Engineer specializing in Modern Android Development (MAD). Proficient in
 - 📱 Offline-first | Material 3 | Min SDK 24
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Download](https://img.shields.io/badge/Download%20APK-2E7D32?logo=android&logoColor=white)](https://github.com/dn-sandeeep/Personal-Finance-Companion/releases/latest)
 
 ---
 
